@@ -1,0 +1,3 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,906013,a=>{a.v(b=>Promise.all(["static/immutable/chunks/1yec-i22lvehh.js","static/immutable/chunks/2l1ei3e0tggvh.js","static/immutable/chunks/2ji6fc768atde.js","static/immutable/chunks/1p3lcgg1x1nzm.js","static/immutable/chunks/3g3o77_87kvqx.js","static/immutable/chunks/24guepgclrbxq.js"].map(b=>a.l(b))).then(()=>b(969832)))},22724,a=>{a.v(b=>Promise.all(["static/immutable/chunks/0jme3sl5xcn1t.js","static/immutable/chunks/2ji6fc768atde.js"].map(b=>a.l(b))).then(()=>b(280766)))}]);
+
+//# sourceMappingURL=0f5r6lnd_4-w6.js.map
