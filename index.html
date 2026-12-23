@@ -376,8 +376,8 @@
     bottom:calc(92px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
     width:min(348px,calc(100vw - 32px));
     display:flex;align-items:center;gap:13px;
-    background:rgba(27,27,37,.96);backdrop-filter:blur(14px);
-    border:1px solid var(--line);border-radius:16px;
+    background:#fff;
+    border:1px solid rgba(0,0,0,.08);border-radius:16px;
     padding:14px 42px 14px 14px;
     box-shadow:0 18px 44px rgba(0,0,0,.45);
     opacity:0;visibility:hidden;transform:translateY(14px);pointer-events:none;
@@ -387,23 +387,23 @@
   .sp-avatar{
     position:relative;flex:none;width:44px;height:44px;border-radius:50%;
     display:grid;place-items:center;
-    background:rgba(232,38,45,.16);color:#ff8a8e;
+    background:rgba(232,38,45,.12);color:var(--red-dark);
     font-weight:800;font-size:1.05rem;
   }
   .sp-avatar::after{
     content:"";position:absolute;right:-1px;bottom:-1px;width:13px;height:13px;
-    border-radius:50%;background:var(--green);border:2.5px solid var(--panel-2);
+    border-radius:50%;background:var(--green);border:2.5px solid #fff;
   }
   .sp-text{min-width:0}
-  .sp-text p{margin:0;font-size:.94rem;line-height:1.4;color:#e6e2ef}
-  .sp-text p b{color:#fff}
-  .sp-text p .sp-plan{color:var(--amber);font-weight:800;white-space:nowrap}
-  .sp-text span{display:block;margin-top:2px;color:var(--muted);font-size:.8rem}
+  .sp-text p{margin:0;font-size:.94rem;line-height:1.4;color:#2a2a33}
+  .sp-text p b{color:#111116}
+  .sp-text p .sp-plan{color:#9c5700;font-weight:800;white-space:nowrap}
+  .sp-text span{display:block;margin-top:2px;color:#5f5c6b;font-size:.8rem}
   .sp-close{
     position:absolute;top:6px;right:6px;width:32px;height:32px;border-radius:50%;
-    border:0;background:transparent;color:var(--muted);display:grid;place-items:center;
+    border:0;background:transparent;color:#6b6877;display:grid;place-items:center;
   }
-  .sp-close:hover{background:rgba(255,255,255,.08);color:var(--text)}
+  .sp-close:hover{background:rgba(0,0,0,.06);color:#111116}
   .social-proof:not(.is-visible) .sp-close{display:none}
 
 
