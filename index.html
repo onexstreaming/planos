@@ -374,7 +374,9 @@
     position:fixed;left:20px;z-index:55;
     /* fica acima da barra fixa, sem cobrir o botão Dúvida? */
     bottom:calc(92px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
-    width:min(250px,calc(100vw - 32px));
+    /* tamanho fixo: todas as notificações têm a mesma largura e altura,
+       independente do nome, do plano ou do tempo */
+    width:250px;max-width:calc(100vw - 32px);height:84px;
     display:flex;align-items:center;gap:10px;
     background:#fff;
     border:1px solid rgba(0,0,0,.08);border-radius:14px;
@@ -394,11 +396,15 @@
     content:"";position:absolute;right:-1px;bottom:-1px;width:13px;height:13px;
     border-radius:50%;background:var(--green);border:2.5px solid #fff;
   }
-  .sp-text{min-width:0}
-  .sp-text p{margin:0;font-size:.9rem;line-height:1.35;color:#2a2a33}
+  .sp-text{flex:1;min-width:0}
+  /* reserva sempre 2 linhas para a mensagem, para o tempo ficar
+     na mesma posição em todas as notificações */
+  .sp-text p{margin:0;font-size:.9rem;line-height:1.35;min-height:2.7em;color:#2a2a33}
   .sp-text p b{color:#111116}
   .sp-text p .sp-plan{color:#9c5700;font-weight:800;white-space:nowrap}
-  .sp-text span{display:block;margin-top:2px;color:#5f5c6b;font-size:.8rem}
+  /* tempo em uma linha só: "há poucos minutos · ONEX" não quebra
+     e não aumenta a altura do card */
+  .sp-text span{display:block;margin-top:2px;color:#5f5c6b;font-size:.8rem;line-height:1.35;white-space:nowrap}
   .sp-close{
     position:absolute;top:6px;right:6px;width:32px;height:32px;border-radius:50%;
     border:0;background:transparent;color:#6b6877;display:grid;place-items:center;
@@ -448,7 +454,7 @@
     .strip .btn{width:100%}
     footer{padding-bottom:130px}
     .sticky-bar .btn{flex:1;padding:13px 10px;font-size:.95rem}
-    .social-proof{left:12px;width:min(240px,calc(100vw - 24px))}
+    .social-proof{left:12px;width:240px;max-width:calc(100vw - 24px)}
   }
   @media (prefers-reduced-motion:reduce){
     html{scroll-behavior:auto}
